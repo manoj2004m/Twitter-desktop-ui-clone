@@ -1,0 +1,36 @@
+*{
+      font-family: "Roboto", sans-serif;
+
+}
+
+.big-container{
+    height: 100vh;
+    width: 100%;
+}
+.banner{
+    width: 60%;
+    background-image: url(assets/Screenshot\ 2026-07-05\ 181531.png);
+    background-size: cover;
+    background-position: center;
+}
+.happening{
+    width: 40%;
+}
+.twitter-logo{
+    height: -41px;
+    width: 50px;
+}
+.custom-btn{
+    height: 50px;
+    width: 300px;
+    border-radius: 20px;
+    border: 2px solid gray;
+}
+
+.custom-btn > img{
+    height: 30px;
+    width: 30px;
+}
+.footer{
+    margin-top: 15px;
+}
