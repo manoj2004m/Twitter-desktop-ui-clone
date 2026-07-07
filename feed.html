@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="h-screen overflow-hidden bg-white">
+    <!-- main page div -->
+     <div class="flex h-screen w-screen overflow-hidden">
+        <!-- =====Left Sidebar====== -->
+         <div class="w-[25%] border-r border-gray-300 flex flex-col justify-between px-8 py-4">
+            <!-- top section -->
+             <div>
+                <!-- twitter logo -->
+             <img src="assets/twitter-logo-4 1.png" alt="twitter" class="w-8 h-8 ml-3 mb-8 cursor-pointer">
+
+              <!-- navigation -->
+               <div class="flex flex-col gap-2">
+
+                <button class="flex cursor-pointer items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/home fill.png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Home</span>
+                </button>
+
+                <button class="flex cursor-pointer items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/Vector (3).png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Explore</span>
+                </button>
+                
+                <button class="flex cursor-pointer items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/Vector.png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Notification</span>
+                </button>
+
+                <button class="flex cursor-pointer items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/Vector (1).png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Messages</span>
+                </button>
+
+                <button class="flex cursor-pointer items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/bookmarks.png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Bookmarks</span>
+                </button>
+
+                <button class="flex cursor-pointer items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/lists.png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Lists</span>
+                </button>
+
+                <button class="cursor-pointer flex items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/Vector (2).png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">Profile</span>
+                </button>
+
+                <button class="cursor-pointer flex items-center gap-5 hover:bg-gray-200 rounded-full px-4 py-3 w-fit transition">
+                    <img src="assets/more.png" alt="home" class="w-7 h-7">
+                    <span class="text-xl font-bold">More</span>
+                </button>
+
+                <!-- tweet button -->
+
+                <button class="cursor-pointer bg-[#1D9BF0] mt-5 hover:bg-[#1a8cd8] transition text-white font-bold text-lg py-3 rounded-full w-60">Tweet</button>
+
+                
+
+               </div>
+
+             </div>
+             <!-- bottom profile -->
+              <div class="flex justify-between items-center hover:bg-gray-200 rounded-full px-3 py-3 cursor-pointer">
+                <div class="flex items-center gap-3">
+                    <img src="assets/Ellipse 3.png" alt="profile" class="w-12 h-12 rounded-full object-cover">
+                     <p class="text-gray-500 text-sm">@Unknown_User</p>
+                </div>
+                     <button class="text-2xl font-bold items-center">...</button>
+
+              </div>
+         </div>
+               <!-- div for middle part -->
+        <!-- ======================= MIDDLE SECTION ======================= -->
+<div class="w-[45%] h-screen border-r border-gray-300 bg-white flex flex-col">
+
+    <!-- header -->
+     <div class="flex justify-between items-center px-5 py-4 border-b border-gray-200">
+        <h1 class="text-xl font-bold">Home</h1>
+        <img src="assets/Customize.png" alt="star" class="w-5 h-5">
+     </div>
+     <div class="flex-1 overflow-auto">
+        <!-- create Tweet -->
+        <div class="px-5 py-4 border-b border-gray-200">
+            <div class="flex gap-4">
+                 <img src="assets/Ellipse 3.png" alt="profile" class="w-12 h-12 rounded-full object-cover">
+            <input type="text" placeholder="What's happening" class="flex-1 text-xl outline-none placeholder:text-gray-500">
+            </div>
+            <div class="flex justify-between items-center mt-5 ml-16">
+                <div class="flex gap-5">
+                    <img src="assets/image.png" alt="" class="cursor-pointer w-5 h-5">
+                     <img src="assets/Vector (4).png" alt="" class="cursor-pointer w-5 h-5">
+                    <img src="assets/Vector (5).png" alt="" class="cursor-pointer w-5 h-5">
+
+                    <img src="assets/Vector (6).png" alt="" class="cursor-pointer w-5 h-5">
+                    <img src="assets/Group.png" alt="" class="cursor-pointer w-5 h-5">
+                </div>
+                <button class="bg-[#1D9BF0] text-white font-bold rounded-full px-6 cursor-pointer py-2">Tweet</button>
+            </div>
+           
+        </div>
+        <div class="  gap-4 px-5 py-4 border-b border-gray-200 hover:bg-gray-50">
+            <div class="flex-1 ">
+                <div class="flex justify-between ">
+                                <img src="assets/Ellipse 6.png" alt="user" class="h-12 rounded-full w-12">
+
+                    <div class="mr-6">
+                        <span class="font-bold ">
+                            Designsta
+                        </span>
+                        <span class="text-gray-500">
+                            @inner . 25m
+                        </span>
+                         <p class="mt-1 leading-6">
+                    Twitterdagi ayol-erkak qarama-qarshiliklaridan
+                o'zinglar zerikmadinglarmi?
+                </p>
+                    </div>
+                    <button class="text-xl text-gray-500">...</button>
+                    
+
+                </div>
+               
+                <div class="flex justify-between mt-5 text-gray-500 max-w-md">
+                    <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/comment.png">
+                    <span>10</span>
+                </div>
+
+                <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/retweet.png">
+                    <span>1</span>
+                </div>
+                 <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/like.png">
+                    <span>8</span>
+                </div>
+
+                <img class="w-5 h-5"
+                    src="assets/share.png">
+
+                <img class="w-5 h-5"
+                    src="assets/statistics.png">
+                    
+                </div>
+            </div>
+        </div>
+         <div class="  gap-4 px-5 py-4 border-b border-gray-200 hover:bg-gray-50">
+
+            <div class="flex-1 ">
+                <div class="flex justify-between">
+                                <img src="assets/Ellipse 6 (1).png" alt="user" class="h-12 rounded-full w-12">
+
+                    <div class="ml-2">
+                        <span class="font-bold">
+                            cloutexhibition
+                        </span>
+                        <span class="text-gray-500">
+                            @RajLahoti · 22m
+                        </span>
+                         <p class="mt-1 leading-6">
+                   YPIP dasturining bu yilgi sezoni ham o’z nihoyasiga yetmoqda. Mentorlik davomida talaba va yangi bitiruvchilarni o’sayotganini ko’rib hursand bo’ladi odam.
+                </p>
+                    </div>
+                    <button class="text-xl text-gray-500">...</button>
+                    
+
+                </div>
+               
+                <div class="flex justify-between mt-5 text-gray-500 max-w-md">
+                    <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/comment.png">
+                    <span></span>
+                </div>
+
+                <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/retweet (1).png">
+                    <span class="text-green-500">5</span>
+                </div>
+                 <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/like fill.png">
+                    <span class="text-red-500">9</span>
+                </div>
+
+                <img class="w-5 h-5"
+                    src="assets/share.png">
+
+                <img class="w-5 h-5"
+                    src="assets/statistics.png">
+                    
+                </div>
+            </div>
+        </div>
+          <div class="  gap-4 px-5 py-4 border-b border-gray-200 hover:bg-gray-50">
+
+            <div class="flex-1 ">
+                <div class="flex justify-between">
+                                <img src="assets/Ellipse 6 (2).png" alt="user" class="h-12 rounded-full w-12">
+
+                    <div class="ml-2">
+                        <span class="font-bold">
+                            CreativePhoto
+                        </span>
+                        <span class="text-gray-500">
+                            @cloutexhibition · 1h
+                        </span>
+                         <p class="mt-2">
+                Lunch.....
+            </p>
+
+            <p class="mb-4">
+                Delicious 😋
+            </p>
+            <img src="assets/image 8.png" alt="">
+                    </div>
+                    <button class="text-xl text-gray-500">...</button>
+                    
+
+                </div>
+
+               
+                <div class="flex justify-between mt-5 text-gray-500 max-w-md">
+                    <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/comment.png">
+                    <span>10</span>
+                </div>
+
+                <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/retweet.png">
+                    <span>1</span>
+                </div>
+                 <div class="flex gap-2 items-center">
+                    <img class="w-5 h-5" src="assets/like.png">
+                    <span>8</span>
+                </div>
+
+                <img class="w-5 h-5"
+                    src="assets/share.png">
+
+                <img class="w-5 h-5"
+                    src="assets/statistics.png">
+                    
+                </div>
+            </div>
+        </div>
+       
+     </div>
+
+</div>
+<!-- right side bar -->
+        <div class="w-[30%] h-screen px-6 pt-4  overflow-y-auto">
+            <!-- search -->
+             <div class="bg-gray-100 rounded-full px-5 py-3">
+                <input type="text" placeholder="Search Twitter" class="bg-transparent outline-none w-full">
+             </div>
+             <!-- Trends -->
+             
+    <div class="bg-gray-100 rounded-2xl mt-5 p-5">
+
+        <div class="flex justify-between mb-4">
+
+            <h2 class="font-bold text-xl">
+                Trends for you
+            </h2>
+
+            ⚙
+
+        </div>
+
+        <div class="space-y-5">
+
+            <div>
+
+                <p class="text-gray-500 text-sm">
+                    Trending in Germany
+                </p>
+
+                <h3 class="font-bold">
+                    Revolution
+                </h3>
+
+                <p class="text-gray-500 text-sm">
+                    50.4K Tweets
+                </p>
+
+            </div>
+
+            <div>
+
+                <p class="text-gray-500 text-sm">
+                    Trending in Germany
+                </p>
+
+                <h3 class="font-bold">
+                    Revolution
+                </h3>
+
+                <p class="text-gray-500 text-sm">
+                    50.4K Tweets
+                </p>
+
+            </div>
+
+            <div>
+
+                <p class="text-gray-500 text-sm">
+                    Trending in Germany
+                </p>
+
+                <h3 class="font-bold">
+                    Revolution
+                </h3>
+
+                <p class="text-gray-500 text-sm">
+                    50.4K Tweets
+                </p>
+
+            </div>
+
+            <a href="#" class="text-blue-500">
+                Show more
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Who To Follow -->
+
+    <div class="bg-gray-100 rounded-2xl mt-5 p-5">
+
+        <h2 class="font-bold text-xl mb-5">
+            You might like
+        </h2>
+
+        <div class="flex justify-between items-center mb-5">
+
+            <div class="flex gap-3">
+
+                <img class="w-12 h-12 rounded-full"
+                    src="assets/Ellipse 5.png">
+
+                <div>
+
+                    <h3 class="font-bold">
+                        Mushtariy
+                    </h3>
+
+                    <p class="text-gray-500 text-sm">
+                        @Mushtar565266
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="bg-black text-white px-5 py-2 rounded-full">
+                Follow
+            </button>
+
+        </div>
+
+        <div class="flex justify-between items-center">
+
+            <div class="flex gap-3">
+
+                <img class="w-12 h-12 rounded-full"
+                    src="assets/Ellipse 5 (1).png">
+
+                <div>
+
+                    <h3 class="font-bold">
+                        Shuhratbek
+                    </h3>
+
+                    <p class="text-gray-500 text-sm">
+                        @mrshukhrat
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button class="bg-black text-white px-5 py-2 rounded-full">
+                Follow
+            </button>
+
+        </div>
+
+        <a href="#" class="text-blue-500 block mt-5">
+            Show more
+        </a>
+
+    </div>
+
+    <!-- Footer -->
+
+    <div class="text-xs text-gray-500 mt-6 leading-6">
+
+        Terms of Service &nbsp;
+        Privacy Policy &nbsp;
+        Cookie Policy <br>
+
+        Imprint &nbsp;
+        Ads Info &nbsp;
+        More <br>
+
+        © 2021 Twitter Inc.
+
+    </div>
+
+            </div>
+
+
+     </div>
+
+  
+
+    
+</body>
+</html>

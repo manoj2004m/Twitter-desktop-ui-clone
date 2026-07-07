@@ -1,0 +1,33 @@
+*{
+      font-family: "Roboto", sans-serif;
+
+}
+
+
+.login-box{
+    height: 300px;
+    width: 300px;
+}
+.size{
+    height: -40px;
+    width: 50px;
+}
+
+.log{
+    height: 50px;
+    width: 300px;
+    border: 2px solid gray;
+    border-radius: 20%;
+
+    background:#1DA1F2;
+}   
+.log-btn{
+    background:#1DA1F2;
+    color:white;
+    height:45px;
+    border:none;
+}
+.log-btn:hover{
+    background:#0d8be6;
+    color:white;
+}
